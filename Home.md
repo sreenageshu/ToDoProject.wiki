@@ -12,7 +12,7 @@ The TaskList will be the list of all the tasks to be done to complete the Actual
 * ExpectedTotalBudget
 * ActualBudget
 <br>
-TaskList
+**TaskList**
 * TaskListID
 * (fk)TaskID
 * Task description
