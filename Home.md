@@ -25,3 +25,5 @@ Identify the technologies that will best suit this project.
 
 orauser
 Opentext1!
+
+Administrative Pwd: OT123$
