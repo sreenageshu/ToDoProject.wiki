@@ -16,4 +16,32 @@ SQL> create table accounts(UserID varchar(20) references Users(UserID));
 
 Table created.
 
-SQL> create table 
+
+TaskMain
+
+TaskID
+TaskTitle
+StartDate
+ExpectedEndDate
+ActualEndDate
+Priority
+ExpectedTotalBudget
+ActualBudget 
+TaskList
+TaskListID
+(fk)TaskID
+Task description
+Status (open/inprogress/closed)
+SpentAmount
+
+SQL> create table TaskMain(
+TaskID                     number primary key,
+TaskTitle                  varchar2(50) not null,
+StartDate                  Date default sysdate,
+ExpectedEndDate            Date,
+ActualEndDate              Date
+Priority                   number check in (1,2,3,4,5),
+ExpectedTotalBudget       number(12,2),
+ActualBudget              number(12,2)
+);
+
