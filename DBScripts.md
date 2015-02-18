@@ -33,7 +33,7 @@ TaskListID
 Task description
 Status (open/inprogress/closed)
 SpentAmount
-
+> 
 SQL> create table TaskMain(
 TaskID                     number primary key,
 TaskTitle                  varchar2(50) not null,
@@ -54,3 +54,15 @@ ActualBudget              number(12,2)
  Status  varchar2(20),
  SpentAmount number(12,2)
  )
+
+insert into taskmain values(&taskid,
+'&title', sysdate, sysdate, sysdate, 1, null, null);
+
+insert into tasklist values(
+&listid,
+&taskid,
+'dummy description',
+sysdate,
+'completed',
+1000);
+> 
