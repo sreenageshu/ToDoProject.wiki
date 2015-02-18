@@ -45,3 +45,12 @@ ExpectedTotalBudget       number(12,2),
 ActualBudget              number(12,2)
 );
 
+
+ Create Table TaskList(
+ TaskListID number primary key,
+ TaskID  number references TaskMain(TaskID),
+ Taskdescription varchar2(40) not null,
+ TaskDate     date default sysdate,
+ Status  varchar2(20),
+ SpentAmount number(12,2)
+ )
