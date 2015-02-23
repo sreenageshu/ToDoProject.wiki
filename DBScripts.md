@@ -34,16 +34,19 @@ Task description
 Status (open/inprogress/closed)
 SpentAmount
 > 
-SQL> create table TaskMain(
-TaskID                     number primary key,
-TaskTitle                  varchar2(50) not null,
-StartDate                  Date default sysdate,
-ExpectedEndDate            Date,
-ActualEndDate              Date
-Priority                   number check in (1,2,3,4,5),
-ExpectedTotalBudget       number(12,2),
-ActualBudget              number(12,2)
-);
+` ff
+dd`
+SQL> create table TaskMain( 
+TaskID number primary key, 
+TaskTitle varchar2(50) not null, 
+StartDate Date default sysdate, 
+ExpectedEndDate Date default sysdate, 
+ActualEndDate Date default sysdate,
+Priority number,
+ ExpectedTotalBudget number(12,2), ActualBudget number(12,2))
+/
+
+/
 
 
  Create Table TaskList(
